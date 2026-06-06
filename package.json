@@ -1,0 +1,15 @@
+{
+  "name": "space-jet-escape",
+  "version": "1.0.0",
+  "description": "Space Jet Escape – A galactic adventure game by Imsal Nazir",
+  "author": "Imsal Nazir",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "build": "echo 'No build step needed – static HTML game'"
+  },
+  "keywords": ["game", "space", "arcade", "html5", "canvas"],
+  "homepage": "https://space-jet-escape.vercel.app"
+}
